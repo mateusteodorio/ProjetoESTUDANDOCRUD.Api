@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35122.118
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ESTUDANDOCRUD.Api", "ESTUDANDOCRUD.Api\ESTUDANDOCRUD.Api.csproj", "{70A2B236-A08A-45D3-9029-36BD77D3A7B5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{70A2B236-A08A-45D3-9029-36BD77D3A7B5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{70A2B236-A08A-45D3-9029-36BD77D3A7B5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{70A2B236-A08A-45D3-9029-36BD77D3A7B5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{70A2B236-A08A-45D3-9029-36BD77D3A7B5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {838C9BA4-3339-481F-A5B1-8877ABA40A64}
+	EndGlobalSection
+EndGlobal
